@@ -7,6 +7,8 @@
 แต่การเรียนรู้ `Deep Learning` เป็นการนำความรู้จากหลายๆ แขนง หลายๆ ศาสตร์ มาประยุกต์ การที่จะทำแบบการเขียน `Programming` ธรรมดานั้นเป็นไปไม่ได้เลย เพราะจากการเขียน `code` ตามตัวอย่าง เช่น `iris` หรือ `LinearRegression` `sklearn` มันยุ่งจนอิรุงตุงนังไปหมด
 
 แม้ที่ปรึกษาจะแนะนำ `TensorFlow` ให้ศึกษาแต่มันไม่ง่ายที่จะเริ่มต้นเลย ทึกอย่างมีลำดับ ทุกอย่างมีขั้นตอน
-1. Machine Learning
-2. Deep Learning
-3. Neural Network
+1. `Machine Learning`
+2. `Deep Learning`
+3. `Neural Network`
+
+แล้วจึงจะนำไปประยุกต์ใช้กับ `TensorFlow`
